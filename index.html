@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Declaração de Amor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Exibe a frase atual -->
+        <div class="declaration">
+            <p id="text-declaration">Clique nas setas para ver as frases.</p>
+        </div>
+        
+        <!-- Navegação com setas -->
+        <div class="navigation">
+            <button id="prev-btn" class="nav-btn" onclick="mudarTexto('prev')">← Anterior</button>
+            <button id="next-btn" class="nav-btn" onclick="mudarTexto('next')">Próxima →</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
